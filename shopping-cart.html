@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | Bean Boutique Coffee Shop</title>
+  <meta name="description" content="Review the coffee and equipment you've added to your Bean Boutique basket.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">B</span>
+        Bean Boutique
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="coffee-selection.html">Coffee Selection</a></li>
+          <li><a href="brewing-equipment.html">Brewing Equipment</a></li>
+          <li><a href="events-workshops.html">Events &amp; Workshops</a></li>
+          <li><a href="special-offers.html">Special Offers</a></li>
+          <li><a href="shopping-cart.html" class="active cart-link">🛒 Cart <span class="cart-count">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-backdrop"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-cart page-banner">
+      <div class="container">
+        <h1>Your Shopping Cart</h1>
+        <p class="tagline">Add favourites now — checkout unlocks once online ordering goes live.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="visually-hidden">Your Basket Items</h2>
+
+        <p id="empty-cart" class="empty-cart">
+          Your cart is empty. <a href="coffee-selection.html">Browse our coffee selection</a> or
+          <a href="brewing-equipment.html">shop brewing equipment</a> to get started.
+        </p>
+
+        <table class="cart-table" id="cart-table">
+          <thead>
+            <tr>
+              <th scope="col">Item</th>
+              <th scope="col">Price</th>
+              <th scope="col">Quantity</th>
+              <th scope="col">Total</th>
+              <th scope="col"><span class="visually-hidden">Remove</span></th>
+            </tr>
+          </thead>
+          <tbody id="cart-items-body"></tbody>
+        </table>
+
+        <div class="cart-summary mt-2" id="cart-summary">
+          <div class="summary-row"><span>Subtotal</span><span id="cart-subtotal">£0.00</span></div>
+          <div class="summary-row"><span>Delivery</span><span>Calculated at checkout</span></div>
+          <div class="summary-row total"><span>Estimated Total</span><span id="cart-total">£0.00</span></div>
+          <button type="button" class="btn btn-primary btn-full" disabled>Checkout (Coming Soon)</button>
+          <p class="form-hint text-center">Online payments aren't live yet — this prototype saves your basket in your browser only.</p>
+
+          <details class="trust-widget">
+            <summary>🔒 How we protect your data</summary>
+            <p>When online checkout launches, all payment details will be encrypted in transit (TLS/HTTPS) and processed by a PCI-compliant payment provider — Bean Boutique never stores card numbers on our own servers.</p>
+            <p>Your basket is currently stored only in your browser's local storage and is never sent to us until you choose to check out.</p>
+          </details>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo"><span class="logo-mark">B</span>Bean Boutique</a>
+          <p>A neighbourhood coffee shop sharing unique blends, brewing know-how and community events with a wider audience.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="X / Twitter">X</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-heading">Shop</p>
+          <ul>
+            <li><a href="coffee-selection.html">Coffee Selection</a></li>
+            <li><a href="brewing-equipment.html">Brewing Equipment</a></li>
+            <li><a href="special-offers.html">Subscriptions</a></li>
+            <li><a href="shopping-cart.html">Shopping Cart</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Company</p>
+          <ul>
+            <li><a href="events-workshops.html">Events &amp; Workshops</a></li>
+            <li><a href="index.html#shop-map">Visit Us</a></li>
+            <li><a href="index.html">Our Story</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Stay in the loop</p>
+          <p>Roasting news, offers and event invites — no spam.</p>
+          <form id="footer-newsletter-form">
+            <label for="footer-newsletter-email" class="visually-hidden">Email address</label>
+            <input type="email" id="footer-newsletter-email" required placeholder="you@example.com">
+            <button type="submit" class="btn btn-small btn-primary mt-2">Subscribe</button>
+            <p id="footer-newsletter-status" class="form-hint" role="status"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bean Boutique Coffee Shop.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

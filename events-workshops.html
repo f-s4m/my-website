@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Events &amp; Workshops | Bean Boutique Coffee Shop</title>
+  <meta name="description" content="Coffee tastings, brewing classes and meet-the-roaster events at Bean Boutique — register online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">B</span>
+        Bean Boutique
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="coffee-selection.html">Coffee Selection</a></li>
+          <li><a href="brewing-equipment.html">Brewing Equipment</a></li>
+          <li><a href="events-workshops.html" class="active">Events &amp; Workshops</a></li>
+          <li><a href="special-offers.html">Special Offers</a></li>
+          <li><a href="shopping-cart.html" class="cart-link">🛒 Cart <span class="cart-count">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-backdrop"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-events page-banner">
+      <div class="container">
+        <h1>Events &amp; Workshops</h1>
+        <p class="tagline">Coffee tastings, brewing classes and meet-the-roaster sessions.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">What's On</span>
+          <h2>Upcoming Events</h2>
+        </div>
+
+        <div class="event-card">
+          <div class="event-date"><span class="day">06</span><span class="month">Sep</span></div>
+          <div>
+            <h3>Meet-the-Roaster Tasting</h3>
+            <p class="event-meta">Saturday · 10:00–11:30 · In-store · £15pp</p>
+            <p>Sample four seasonal single-origins with our head roaster and learn how origin and process shape flavour.</p>
+          </div>
+          <a href="#registration-form" class="btn btn-small btn-dark">Register</a>
+        </div>
+
+        <div class="event-card">
+          <div class="event-date"><span class="day">13</span><span class="month">Sep</span></div>
+          <div>
+            <h3>Home Espresso Basics</h3>
+            <p class="event-meta">Sunday · 14:00–16:00 · In-store · £35pp</p>
+            <p>A hands-on class covering dosing, tamping and milk texturing on our espresso machines.</p>
+          </div>
+          <a href="#registration-form" class="btn btn-small btn-dark">Register</a>
+        </div>
+
+        <div class="event-card">
+          <div class="event-date"><span class="day">20</span><span class="month">Sep</span></div>
+          <div>
+            <h3>Brewing Methods Workshop</h3>
+            <p class="event-meta">Sunday · 11:00–12:30 · In-store · £20pp</p>
+            <p>Compare French press, pour-over, AeroPress and moka pot side by side, brewed from the same beans.</p>
+          </div>
+          <a href="#registration-form" class="btn btn-small btn-dark">Register</a>
+        </div>
+
+        <div class="event-card">
+          <div class="event-date"><span class="day">27</span><span class="month">Sep</span></div>
+          <div>
+            <h3>Coffee Cupping Club</h3>
+            <p class="event-meta">Sunday · 10:00–11:00 · In-store · Free for subscribers</p>
+            <p>Our monthly cupping session — score and discuss the newest arrivals with fellow coffee lovers.</p>
+          </div>
+          <a href="#registration-form" class="btn btn-small btn-dark">Register</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="form-card">
+          <div class="section-header mb-0">
+            <span class="eyebrow">Save Your Spot</span>
+            <h2>Register for an Event</h2>
+          </div>
+
+          <p id="registration-confirm" class="confirm-banner" role="status"></p>
+
+          <form id="registration-form" novalidate>
+            <div class="form-field">
+              <label for="reg-first-name">First name</label>
+              <input type="text" id="reg-first-name" name="firstName" required>
+              <p class="form-error">Please enter your first name.</p>
+            </div>
+            <div class="form-field">
+              <label for="reg-last-name">Last name</label>
+              <input type="text" id="reg-last-name" name="lastName" required>
+              <p class="form-error">Please enter your last name.</p>
+            </div>
+            <div class="form-field">
+              <label for="reg-email">Email address</label>
+              <input type="email" id="reg-email" name="email" required>
+              <p class="form-error">Please enter a valid email address.</p>
+            </div>
+            <div class="form-field">
+              <label for="reg-event">Which event?</label>
+              <select id="reg-event" name="event">
+                <option>Meet-the-Roaster Tasting — 6 Sep</option>
+                <option>Home Espresso Basics — 13 Sep</option>
+                <option>Brewing Methods Workshop — 20 Sep</option>
+                <option>Coffee Cupping Club — 27 Sep</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit Registration</button>
+            <p class="form-hint">We'll email your confirmation and a calendar invite — no payment required online yet.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo"><span class="logo-mark">B</span>Bean Boutique</a>
+          <p>A neighbourhood coffee shop sharing unique blends, brewing know-how and community events with a wider audience.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="X / Twitter">X</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-heading">Shop</p>
+          <ul>
+            <li><a href="coffee-selection.html">Coffee Selection</a></li>
+            <li><a href="brewing-equipment.html">Brewing Equipment</a></li>
+            <li><a href="special-offers.html">Subscriptions</a></li>
+            <li><a href="shopping-cart.html">Shopping Cart</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Company</p>
+          <ul>
+            <li><a href="events-workshops.html">Events &amp; Workshops</a></li>
+            <li><a href="index.html#shop-map">Visit Us</a></li>
+            <li><a href="index.html">Our Story</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Stay in the loop</p>
+          <p>Roasting news, offers and event invites — no spam.</p>
+          <form id="footer-newsletter-form">
+            <label for="footer-newsletter-email" class="visually-hidden">Email address</label>
+            <input type="email" id="footer-newsletter-email" required placeholder="you@example.com">
+            <button type="submit" class="btn btn-small btn-primary mt-2">Subscribe</button>
+            <p id="footer-newsletter-status" class="form-hint" role="status"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bean Boutique Coffee Shop.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

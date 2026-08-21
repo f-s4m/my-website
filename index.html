@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bean Boutique Coffee Shop | Home</title>
+  <meta name="description" content="Bean Boutique — a neighbourhood coffee shop bringing unique blends, brewing equipment and community events online.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">B</span>
+        Bean Boutique
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="coffee-selection.html">Coffee Selection</a></li>
+          <li><a href="brewing-equipment.html">Brewing Equipment</a></li>
+          <li><a href="events-workshops.html">Events &amp; Workshops</a></li>
+          <li><a href="special-offers.html">Special Offers</a></li>
+          <li><a href="shopping-cart.html" class="cart-link">🛒 Cart <span class="cart-count">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-backdrop"></div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero hero-home">
+      <div class="container">
+        <h1>Warmth, Community &amp; Exceptional Coffee</h1>
+        <p class="tagline">Small-batch blends, hand-picked brewing gear and neighbourhood events — now online.</p>
+        <div class="hero-actions">
+          <a href="coffee-selection.html" class="btn btn-primary">Shop Coffee</a>
+          <a href="events-workshops.html" class="btn btn-outline">See Events</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured slideshow (Swiper.js plugin) -->
+    <section class="section" aria-label="Featured products and events">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Fresh this week</span>
+          <h2>Featured Picks</h2>
+        </div>
+
+        <div class="swiper hero-slider">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="card slide-card">
+                <img src="images/latte-art.jpg" alt="Latte with heart-shaped latte art">
+                <div class="card-body">
+                  <span class="tag">Best Seller</span>
+                  <h3>Ethiopia Yirgacheffe</h3>
+                  <p>Bright, floral, single-origin — our most-loved bag this month.</p>
+                  <a href="coffee-selection.html" class="btn btn-small btn-dark">View Blend</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card slide-card">
+                <img src="images/espresso-machine.jpg" alt="Espresso machine brewing a shot">
+                <div class="card-body">
+                  <span class="tag">New Arrival</span>
+                  <h3>Home Espresso Machines</h3>
+                  <p>Café-quality espresso, brewed on your own countertop.</p>
+                  <a href="brewing-equipment.html" class="btn btn-small btn-dark">Shop Equipment</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card slide-card">
+                <img src="images/coffee-tasting.jpg" alt="Guests at a coffee tasting event">
+                <div class="card-body">
+                  <span class="tag">This Saturday</span>
+                  <h3>Meet-the-Roaster Tasting</h3>
+                  <p>Sample four seasonal roasts with our head roaster.</p>
+                  <a href="events-workshops.html" class="btn btn-small btn-dark">Reserve a Spot</a>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="card slide-card">
+                <img src="images/moka-pot.jpg" alt="Stovetop moka pot brewing coffee">
+                <div class="card-body">
+                  <span class="tag">Subscriber Favourite</span>
+                  <h3>Monthly Bean Subscription</h3>
+                  <p>Two freshly roasted bags delivered to your door, every month.</p>
+                  <a href="special-offers.html" class="btn btn-small btn-dark">See Plans</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+          <button class="swiper-button-prev" aria-label="Previous slide"></button>
+          <button class="swiper-button-next" aria-label="Next slide"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infographic strip -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2 class="visually-hidden">Bean Boutique in Numbers</h2>
+        <div class="stats-strip">
+          <div class="stat"><span class="stat-number">12+</span><span class="stat-label">Coffee Origins</span></div>
+          <div class="stat"><span class="stat-number">100%</span><span class="stat-label">Ethically Sourced</span></div>
+          <div class="stat"><span class="stat-number">3</span><span class="stat-label">Workshops / Month</span></div>
+          <div class="stat"><span class="stat-number">500+</span><span class="stat-label">Neighbourhood Regulars</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop by category -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Explore</span>
+          <h2>Shop by Category</h2>
+        </div>
+        <div class="grid grid-4">
+          <a class="card" href="coffee-selection.html">
+            <img src="images/hero-coffee-beans.png" alt="Bowl of roasted coffee beans">
+            <div class="card-body"><h3>Coffee Selection</h3><p>Blends &amp; single-origins</p></div>
+          </a>
+          <a class="card" href="brewing-equipment.html">
+            <img src="images/french-press.jpg" alt="French press brewing coffee">
+            <div class="card-body"><h3>Brewing Equipment</h3><p>Machines, presses &amp; more</p></div>
+          </a>
+          <a class="card" href="events-workshops.html">
+            <img src="images/barista.jpg" alt="Barista leading a coffee class">
+            <div class="card-body"><h3>Events &amp; Workshops</h3><p>Tastings &amp; brewing classes</p></div>
+          </a>
+          <a class="card" href="special-offers.html">
+            <img src="images/coffee-bag.jpg" alt="Bag of Bean Boutique coffee">
+            <div class="card-body"><h3>Subscriptions</h3><p>Fresh beans, delivered</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community feed widget -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">#BeanBoutiqueMoments</span>
+          <h2>From Our Community</h2>
+        </div>
+        <div class="feed-grid">
+          <div class="feed-item"><img src="images/friends-cafe.jpg" alt="Friends enjoying coffee together"><span class="feed-caption">@mia.roasts</span></div>
+          <div class="feed-item"><img src="images/cappuccino.jpg" alt="Cappuccino with latte art"><span class="feed-caption">@dan_drinks_coffee</span></div>
+          <div class="feed-item"><img src="images/coffee-roasting.jpg" alt="Coffee beans in the roaster"><span class="feed-caption">@roast_diary</span></div>
+          <div class="feed-item"><img src="images/cafe-counter.jpg" alt="Barista counter at a coffee shop"><span class="feed-caption">@localbrew.ldn</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit us / map (Leaflet.js plugin) -->
+    <section class="section">
+      <div class="container grid grid-2 align-center-grid">
+        <div>
+          <span class="eyebrow">Visit Us</span>
+          <h2>Find Bean Boutique</h2>
+          <p>Drop by for a cup, a bag of beans, or one of our weekend tastings.</p>
+          <p><strong>14 Roastery Lane, London</strong><br>Mon–Fri 7:30–18:00 · Sat–Sun 8:30–17:00</p>
+          <a href="events-workshops.html" class="btn btn-primary">Upcoming Events</a>
+        </div>
+        <div id="shop-map" class="map-frame" role="application" aria-label="Map showing Bean Boutique's location"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- First-visit discount modal -->
+  <div class="modal-overlay" id="welcome-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-banner"></div>
+      <div class="modal-content">
+        <h3 id="modal-title">Welcome to Bean Boutique!</h3>
+        <p>Sign up for our newsletter and get 10% off your first order.</p>
+        <span class="discount-code">WELCOME10</span>
+        <form id="modal-signup-form" class="modal-form">
+          <label for="modal-email" class="visually-hidden">Email address</label>
+          <input type="email" id="modal-email" required placeholder="you@example.com">
+          <button type="submit" class="btn btn-primary">Get Code</button>
+        </form>
+        <p class="modal-status" role="status"></p>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo"><span class="logo-mark">B</span>Bean Boutique</a>
+          <p>A neighbourhood coffee shop sharing unique blends, brewing know-how and community events with a wider audience.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="X / Twitter">X</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-heading">Shop</p>
+          <ul>
+            <li><a href="coffee-selection.html">Coffee Selection</a></li>
+            <li><a href="brewing-equipment.html">Brewing Equipment</a></li>
+            <li><a href="special-offers.html">Subscriptions</a></li>
+            <li><a href="shopping-cart.html">Shopping Cart</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Company</p>
+          <ul>
+            <li><a href="events-workshops.html">Events &amp; Workshops</a></li>
+            <li><a href="#shop-map">Visit Us</a></li>
+            <li><a href="index.html">Our Story</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Stay in the loop</p>
+          <p>Roasting news, offers and event invites — no spam.</p>
+          <form id="footer-newsletter-form">
+            <label for="footer-newsletter-email" class="visually-hidden">Email address</label>
+            <input type="email" id="footer-newsletter-email" required placeholder="you@example.com">
+            <button type="submit" class="btn btn-small btn-primary mt-2">Subscribe</button>
+            <p id="footer-newsletter-status" class="form-hint" role="status"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bean Boutique Coffee Shop.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

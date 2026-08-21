@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Selection | Bean Boutique Coffee Shop</title>
+  <meta name="description" content="Browse Bean Boutique's unique coffee blends and single-origin coffees — descriptions, tasting notes and brewing methods.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo">
+        <span class="logo-mark">B</span>
+        Bean Boutique
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="coffee-selection.html" class="active">Coffee Selection</a></li>
+          <li><a href="brewing-equipment.html">Brewing Equipment</a></li>
+          <li><a href="events-workshops.html">Events &amp; Workshops</a></li>
+          <li><a href="special-offers.html">Special Offers</a></li>
+          <li><a href="shopping-cart.html" class="cart-link">🛒 Cart <span class="cart-count">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="nav-backdrop"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero-coffee page-banner">
+      <div class="container">
+        <h1>Coffee Selection</h1>
+        <p class="tagline">Unique blends and single-origin coffees, roasted in small batches.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" id="coffee-catalogue">
+        <h2 class="visually-hidden">Full Coffee Catalogue</h2>
+        <div class="search-bar">
+          <span class="search-icon" aria-hidden="true">&#128269;</span>
+          <label for="coffee-search" class="visually-hidden">Search coffees</label>
+          <input type="search" id="coffee-search" class="catalogue-search-input" placeholder="Search by name, origin or tasting note&hellip;">
+        </div>
+
+        <div class="filter-row" role="group" aria-label="Filter by roast level">
+          <button type="button" class="filter-chip active" data-roast="all">All Roasts</button>
+          <button type="button" class="filter-chip" data-roast="light">Light</button>
+          <button type="button" class="filter-chip" data-roast="medium">Medium</button>
+          <button type="button" class="filter-chip" data-roast="dark">Dark</button>
+        </div>
+
+        <p id="results-count" class="text-center form-hint mb-0">8 blends found</p>
+
+        <ul class="grid grid-4 mt-2 list" id="coffee-list">
+
+          <li class="card">
+            <a href="images/hero-coffee-beans.png" class="glightbox" data-gallery="coffee">
+              <img src="images/hero-coffee-beans.png" alt="Bowl of coarsely ground coffee beans">
+            </a>
+            <div class="card-body">
+              <span class="tag coffee-roast">medium</span>
+              <h3 class="coffee-name">House Blend</h3>
+              <p class="card-meta coffee-origin">Origin: Colombia &amp; Brazil</p>
+              <p class="coffee-notes">Chocolate, toasted nut and a soft caramel finish. Our everyday, all-rounder blend.</p>
+              <p class="form-hint">Best brewed: Drip / Filter</p>
+              <div class="card-footer-row">
+                <span class="card-price">£9.50</span>
+                <button class="btn btn-small btn-primary add-to-cart-btn" data-id="coffee-house-blend" data-name="House Blend (250g)" data-price="9.50" data-image="images/hero-coffee-beans.png">Add to Cart</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="card">
+            <a href="images/latte-art.jpg" class="glightbox" data-gallery="coffee">
+              <img src="images/latte-art.jpg" alt="Latte with heart-shaped latte art">
+            </a>
+            <div class="card-body">
+              <span class="tag coffee-roast">light</span>
+              <h3 class="coffee-name">Ethiopia Yirgacheffe</h3>
+              <p class="card-meta coffee-origin">Origin: Yirgacheffe, Ethiopia</p>
+              <p class="coffee-notes">Jasmine, bergamot and a bright citrus acidity. Delicate and fragrant.</p>
+              <p class="form-hint">Best brewed: Pour-Over</p>
+              <div class="card-footer-row">
+                <span class="card-price">£11.00</span>
+                <button class="btn btn-small btn-primary add-to-cart-btn" data-id="coffee-yirgacheffe" data-name="Ethiopia Yirgacheffe (250g)" data-price="11.00" data-image="images/latte-art.jpg">Add to Cart</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="card">
+            <a href="images/pour-over.jpg" class="glightbox" data-gallery="coffee">
+              <img src="images/pour-over.jpg" alt="Pour-over coffee being brewed">
+            </a>
+            <div class="card-body">
+              <span class="tag coffee-roast">light</span>
+              <h3 class="coffee-name">Kenya AA</h3>
+              <p class="card-meta coffee-origin">Origin: Nyeri, Kenya</p>
+              <p class="coffee-notes">Blackcurrant, red apple and a wine-like acidity. Bold and juicy.</p>
+              <p class="form-hint">Best brewed: Pour-Over / AeroPress</p>
+              <div class="card-footer-row">
+                <span class="card-price">£11.50</span>
+                <button class="btn btn-small btn-primary add-to-cart-btn" data-id="coffee-kenya-aa" data-name="Kenya AA (250g)" data-price="11.50" data-image="images/pour-over.jpg">Add to Cart</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="card">
+            <a href="images/coffee-roasting.jpg" class="glightbox" data-gallery="coffee">
+              <img src="images/coffee-roasting.jpg" alt="Coffee beans in a roasting drum">
+            </a>
+            <div class="card-body">
+              <span class="tag coffee-roast">dark</span>
+              <h3 class="coffee-name">Midnight Espresso Roast</h3>
+              <p class="card-meta coffee-origin">Origin: Sumatra &amp; Guatemala</p>
+              <p class="coffee-notes">Dark chocolate, molasses and a heavy, syrupy body. Built for espresso.</p>
+              <p class="form-hint">Best brewed: Espresso / Moka Pot</p>
+              <div class="card-footer-row">
+                <span class="card-price">£10.00</span>
+                <button class="btn btn-small btn-primary add-to-cart-btn" data-id="coffee-midnight-espresso" data-name="Midnight Espresso Roast (250g)" data-price="10.00" data-image="images/coffee-roasting.jpg">Add to Cart</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="card">
+            <a href="images/cappuccino.jpg" class="glightbox" data-gallery="coffee">
+              <img src="images/cappuccino.jpg" alt="Cappuccino with foam and saucer">
+            </a>
+            <div class="card-body">
+              <span class="tag coffee-roast">medium</span>
+              <h3 class="coffee-name">Brazil Santos</h3>
+              <p class="card-meta coffee-origin">Origin: Santos, Brazil</p>
+              <p class="coffee-notes">Milk chocolate, roasted almond and low acidity. Smooth with milk-based drinks.</p>
+              <p class="form-hint">Best brewed: Cafetière / Milk Drinks</p>
+              <div class="card-footer-row">
+                <span class="card-price">£9.00</span>
+                <button class="btn btn-small btn-primary add-to-cart-btn" data-id="coffee-brazil-santos" data-name="Brazil Santos (250g)" data-price="9.00" data-image="images/cappuccino.jpg">Add to Cart</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="card">
+            <a href="images/coffee-bag.jpg" class="glightbox" data-gallery="coffee">
+              <img src="images/coffee-bag.jpg" alt="Bag of Bean Boutique coffee">
+            </a>
+            <div class="card-body">
+              <span class="tag coffee-roast">dark</span>
+              <h3 class="coffee-name">Sumatra Mandheling</h3>
+              <p class="card-meta coffee-origin">Origin: Mandheling, Sumatra</p>
+              <p class="coffee-notes">Earthy, cedar and dark cocoa with a full, low-acid body.</p>
+              <p class="form-hint">Best brewed: French Press</p>
+              <div class="card-footer-row">
+                <span class="card-price">£10.50</span>
+                <button class="btn btn-small btn-primary add-to-cart-btn" data-id="coffee-sumatra" data-name="Sumatra Mandheling (250g)" data-price="10.50" data-image="images/coffee-bag.jpg">Add to Cart</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="card">
+            <a href="images/coffee-tasting.jpg" class="glightbox" data-gallery="coffee">
+              <img src="images/coffee-tasting.jpg" alt="Guests sampling coffee at a tasting">
+            </a>
+            <div class="card-body">
+              <span class="tag coffee-roast">medium</span>
+              <h3 class="coffee-name">Costa Rica Tarrazú</h3>
+              <p class="card-meta coffee-origin">Origin: Tarrazú, Costa Rica</p>
+              <p class="coffee-notes">Honey, orange zest and a crisp, clean finish. Well balanced.</p>
+              <p class="form-hint">Best brewed: Drip / Pour-Over</p>
+              <div class="card-footer-row">
+                <span class="card-price">£10.75</span>
+                <button class="btn btn-small btn-primary add-to-cart-btn" data-id="coffee-costa-rica" data-name="Costa Rica Tarrazú (250g)" data-price="10.75" data-image="images/coffee-tasting.jpg">Add to Cart</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="card">
+            <a href="images/cafe-counter.jpg" class="glightbox" data-gallery="coffee">
+              <img src="images/cafe-counter.jpg" alt="Bags of coffee on a café counter">
+            </a>
+            <div class="card-body">
+              <span class="tag coffee-roast">light</span>
+              <h3 class="coffee-name">Decaf Colombia (Swiss Water)</h3>
+              <p class="card-meta coffee-origin">Origin: Huila, Colombia</p>
+              <p class="coffee-notes">Caramel and red apple — full flavour, chemical-free decaffeination.</p>
+              <p class="form-hint">Best brewed: Any Method</p>
+              <div class="card-footer-row">
+                <span class="card-price">£11.25</span>
+                <button class="btn btn-small btn-primary add-to-cart-btn" data-id="coffee-decaf-colombia" data-name="Decaf Colombia (250g)" data-price="11.25" data-image="images/cafe-counter.jpg">Add to Cart</button>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+
+        <p class="no-results" id="no-results">No coffees match your search — try a different name, origin or note.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo"><span class="logo-mark">B</span>Bean Boutique</a>
+          <p>A neighbourhood coffee shop sharing unique blends, brewing know-how and community events with a wider audience.</p>
+          <div class="social-row">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="X / Twitter">X</a>
+          </div>
+        </div>
+        <div>
+          <p class="footer-heading">Shop</p>
+          <ul>
+            <li><a href="coffee-selection.html">Coffee Selection</a></li>
+            <li><a href="brewing-equipment.html">Brewing Equipment</a></li>
+            <li><a href="special-offers.html">Subscriptions</a></li>
+            <li><a href="shopping-cart.html">Shopping Cart</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Company</p>
+          <ul>
+            <li><a href="events-workshops.html">Events &amp; Workshops</a></li>
+            <li><a href="index.html#shop-map">Visit Us</a></li>
+            <li><a href="index.html">Our Story</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-heading">Stay in the loop</p>
+          <p>Roasting news, offers and event invites — no spam.</p>
+          <form id="footer-newsletter-form">
+            <label for="footer-newsletter-email" class="visually-hidden">Email address</label>
+            <input type="email" id="footer-newsletter-email" required placeholder="you@example.com">
+            <button type="submit" class="btn btn-small btn-primary mt-2">Subscribe</button>
+            <p id="footer-newsletter-status" class="form-hint" role="status"></p>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bean Boutique Coffee Shop.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/list.js@2.3.1/dist/list.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
